@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2531714477d57e04da73a0eb1e0ca502, type: 3}
+  m_Name: SampleAudioTable
+  m_EditorClassIdentifier: 
+  data:
+  - key: 220
+    clip: {fileID: 8300000, guid: 048796a632b46614a953b3c24a0bf21b, type: 3}
+  - key: 2001
+    clip: {fileID: 8300000, guid: 65026c2c493d8574e8331a1d2ae42dce, type: 3}
+  - key: 2002
+    clip: {fileID: 8300000, guid: 9b45a0efdf2e5e0489dfc49c5f891cf8, type: 3}
+  - key: 2003
+    clip: {fileID: 8300000, guid: 52cc8b48affc145469e7bc79df4d2d36, type: 3}
+  - key: 2004
+    clip: {fileID: 8300000, guid: dd4262c1671b73948a16b2185cecbe93, type: 3}
+  - key: 2005
+    clip: {fileID: 8300000, guid: 4cc904583feda3440bf8336676f5c6eb, type: 3}
+  - key: 2006
+    clip: {fileID: 8300000, guid: 45e7e5f7d7836d34c9381b37c453cc06, type: 3}
+  - key: 2007
+    clip: {fileID: 8300000, guid: 3e8bd036ebfa45c4b802865e81ff4a7c, type: 3}
+  - key: 2008
+    clip: {fileID: 8300000, guid: b8372460e343f574cb533ac18f884be6, type: 3}
+  - key: 2010
+    clip: {fileID: 8300000, guid: d714db16830ddee4c9e1e6b61d3a4718, type: 3}
+  - key: 2011
+    clip: {fileID: 8300000, guid: dd6cdb0585b9f4647af02e749a3db807, type: 3}
+  - key: 1
+    clip: {fileID: 8300000, guid: 31d9c165225bea74cb42d9cf9a8800da, type: 3}
+  - key: 2012
+    clip: {fileID: 8300000, guid: d26ebe78b7dfba1439fca78c3899aa2b, type: 3}
+  - key: 2013
+    clip: {fileID: 8300000, guid: 88f78273ccb943d4d96b2ca218d1527d, type: 3}
+  - key: 2014
+    clip: {fileID: 8300000, guid: a8cb4a4dc5220d448bb9197f34678aa0, type: 3}
+  - key: 2015
+    clip: {fileID: 8300000, guid: b6c4a41e05e9d5c4eb72739b5a6d000f, type: 3}
+  - key: 2016
+    clip: {fileID: 8300000, guid: 183838f09cfd75d449c859ff77487043, type: 3}
+  - key: 2017
+    clip: {fileID: 8300000, guid: 5f9aa308f134b2249b19e70c23568401, type: 3}
+  - key: 2018
+    clip: {fileID: 8300000, guid: 4c99e70648e5f774ba495725a7dc173d, type: 3}
+  - key: 2019
+    clip: {fileID: 8300000, guid: df24a119e9ffdef4989e8eeb3fc78a1d, type: 3}
+  - key: 2020
+    clip: {fileID: 8300000, guid: d6818bfd0c00d3948966d1624275702c, type: 3}

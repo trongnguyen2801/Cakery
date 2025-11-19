@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_GAME/Scenes/GameScene.unity
+    guid: a3426da444b174d438a6c861f797bb05
+  m_configObjects:
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 09c147ca74ec2bc4e95c3451d1d36017, type: 2}
+  m_UseUCBPForAssetBundles: 0
